@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QR Code Scanner & Generator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/html5-qrcode"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>📱 QR Code App</h1>
+    <div class="scanner-section">
+      <h2>🔍 Scan QR Code</h2>
+      <div id="reader"></div>
+      <p><b>Scanned Result:</b> <span id="scanResult">None</span></p>
+    </div>
+
+    <hr>
+
+    <div class="generator-section">
+      <h2>✏️ Generate QR Code</h2>
+      <input type="text" id="qrInput" placeholder="Enter text or URL">
+      <button id="generateBtn">Generate QR</button>
+      <div id="qrcode"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
